@@ -2,7 +2,8 @@
 name=Ferramentas Ambientais
 qgisMinimumVersion=3.22
 description=Environmental tools for digitizing, measuring, creating buffers, querying enforcement actions, and viewing protected areas and traditional territories in Parana, Brazil.
-version=1.21.8
+version=1.21.9
+changelog=1.21.9 - Altera a simbologia da camada Área do imóvel para amarelo (#ffff00).
 author=Rithie Ferreira dos Santos
 author_email=ambiental.rithie@gmail.com
 email=ambiental.rithie@gmail.com

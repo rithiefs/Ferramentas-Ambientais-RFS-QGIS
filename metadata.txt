@@ -1,0 +1,13 @@
+[general]
+name=Ferramentas Ambientais
+qgisMinimumVersion=3.22
+description=Ferramentas ambientais para digitalização, medições, buffers, consulta de embargos e visualização de áreas protegidas e territórios tradicionais do Paraná.
+version=1.21.8
+author=Rithie Ferreira dos Santos
+author_email=ambiental.rithie@gmail.com
+email=ambiental.rithie@gmail.com
+about=Plugin para digitalização ambiental e processamento de camadas, com embargos do IAT e IBAMA e catálogo de unidades de conservação e territórios tradicionais do Paraná complementado por bases locais fornecidas pelo usuário. Autor: Rithie Ferreira dos Santos. Sugestões: ambiental.rithie@gmail.com.
+category=Vector
+icon=brasao.jpeg
+experimental=False
+deprecated=False

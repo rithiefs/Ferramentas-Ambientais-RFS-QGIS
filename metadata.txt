@@ -1,7 +1,7 @@
 [general]
 name=Ferramentas Ambientais
 qgisMinimumVersion=3.22
-description=Ferramentas ambientais para digitalização, medições, buffers, consulta de embargos e visualização de áreas protegidas e territórios tradicionais do Paraná.
+description=Environmental tools for digitizing, measuring, creating buffers, querying enforcement actions, and viewing protected areas and traditional territories in Parana, Brazil.
 version=1.21.8
 author=Rithie Ferreira dos Santos
 author_email=ambiental.rithie@gmail.com
@@ -11,3 +11,7 @@ category=Vector
 icon=brasao.jpeg
 experimental=False
 deprecated=False
+license=GPL-2.0-or-later
+homepage=https://github.com/rithiefs/Ferramentas-Ambientais-RFS-QGIS
+repository=https://github.com/rithiefs/Ferramentas-Ambientais-RFS-QGIS
+tracker=https://github.com/rithiefs/Ferramentas-Ambientais-RFS-QGIS/issues

@@ -65,7 +65,7 @@ class QgisAmbientalTools:
             "geometry": "Polygon", "color": "255,0,0,255", "prefix": "desflorestamento"
         },
         "Área do imóvel": {
-            "geometry": "Polygon", "color": "255,215,0,255", "prefix": "area_imovel"
+            "geometry": "Polygon", "color": "255,255,0,255", "prefix": "area_imovel"
         },
         "Rio": {
             "geometry": "LineString", "color": "0,0,255,255", "prefix": "rio"

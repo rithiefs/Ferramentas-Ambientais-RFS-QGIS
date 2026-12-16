@@ -250,7 +250,9 @@ class QgisAmbientalTools:
                     "Accept": "application/geo+json, application/json, */*",
                 },
             )
-            with urlopen(request, timeout=60) as response:
+            if not request.full_url.startswith("https://geopr.iat.pr.gov.br/server/rest/services/"):
+                raise RuntimeError("Endereço do serviço do IAT inválido.")
+            with urlopen(request, timeout=60) as response:  # nosec B310
                 payload = json.loads(response.read().decode("utf-8"))
             if "error" in payload:
                 error = payload["error"]

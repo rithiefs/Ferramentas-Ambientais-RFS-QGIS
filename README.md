@@ -86,6 +86,17 @@ Após a instalação, use o botão com o brasão na barra do QGIS para abrir as 
 
 Compatível com QGIS 3.22 ou superior.
 
+## Créditos e condições das bases geográficas
+
+As bases geográficas incluídas no plugin são de terceiros e mantêm os termos definidos por suas fontes. A licença GPL-2.0-or-later aplica-se ao código do plugin, não substitui nem altera as licenças dos dados.
+
+- **CNUC — Ministério do Meio Ambiente (MMA):** dados do Cadastro Nacional de Unidades de Conservação, com recorte utilizado pelo plugin. Atribuição: MMA/CNUC. O conjunto é disponibilizado sob **CC BY**; consulte os termos e a página da fonte: https://dados.mma.gov.br/pt_BR/dataset/unidadesdeconservacao.
+- **Malha Municipal e limite do Paraná — IBGE:** arquivos da Malha Municipal 2024. Atribuição: Instituto Brasileiro de Geografia e Estatística (IBGE). Licença: **CC BY 4.0**. Fonte: https://www.ibge.gov.br/geociencias/organizacao-do-territorio/malhas-territoriais/malhas_municipais/15774-malhas.html.
+- **Unidades de conservação estaduais — IAT:** dados fornecidos pelo Instituto Água e Terra do Paraná (IAT). Atribuição: IAT. Fonte institucional: https://www.iat.pr.gov.br/Pagina/Mapas-e-Dados-Espaciais.
+- **Unidade de conservação municipal de Guarapuava:** camada fornecida pelo IAT. Créditos: Instituto Água e Terra do Paraná (IAT) e Prefeitura Municipal de Guarapuava.
+- **Unidades de conservação federais e RPPNs — ICMBio:** dados geoespaciais atribuídos ao Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio). Fonte: https://www.gov.br/icmbio/pt-br/dados-icmbio/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais. Os termos específicos aplicáveis aos arquivos incluídos devem ser consultados na fonte do conjunto de dados.
+
+Os dados podem ter sido recortados ou selecionados para o Paraná; consulte as fontes originais para os termos aplicáveis a cada conjunto.
 
 ## Licença
 

@@ -1,6 +1,6 @@
 # Ferramentas Ambientais — plugin para QGIS
 
-Versão 1.21.9 • Paraná
+Versão 1.21.10 • Paraná
 
 Abra **Complementos → Ferramentas Ambientais** ou clique no brasão da barra de ferramentas. Ambos abrem diretamente o mesmo menu de dez funções.
 
